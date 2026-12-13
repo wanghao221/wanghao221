@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 232" role="img" aria-label="Haiyong — WEB GAMES  /  DEV TOOLS">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".28">
+      <stop stop-color="#0a173a"/><stop offset=".58" stop-color="#19388b"/><stop offset="1" stop-color="#7058cf"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="1" y2=".25"><stop stop-color="#2059b2"/><stop offset="1" stop-color="#35c5ef"/></linearGradient>
+    <linearGradient id="shell" x2=".2" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#bdd9ff"/></linearGradient>
+    <clipPath id="panel"><rect width="1120" height="232" rx="22"/></clipPath>
+    <path id="spark" d="M0-14Q1-1 12 0Q1 1 0 14Q-1 1-12 0Q-1-1 0-14" fill="#ffdc80"/>
+    <path id="pad" d="M-107-21Q-98-60-62-54L-25-48H25L62-54Q98-60 107-21L125 45C136 90 104 102 77 74L42 39H-42L-77 74C-104 102-136 90-125 45Z"/>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1120" height="232" fill="url(#sky)"/>
+    <circle cx="876" cy="121" r="194" fill="#98dfff" opacity=".09"/>
+    <circle cx="876" cy="121" r="143" fill="#a9ffff" opacity=".12"/>
+    <g stroke="#a6dcff" opacity=".32" fill="none" transform="rotate(-18 870 100)">
+      <ellipse cx="870" cy="100" rx="266" ry="77"/><ellipse cx="870" cy="100" rx="288" ry="84"/>
+    </g>
+    <path d="M0 202Q134 179 310 207T664 179T957 172T1120 137V232H0Z" fill="url(#sea)" opacity=".8"/>
+    <path d="M0 214Q100 193 306 219T647 210T936 194T1120 175V232H0Z" fill="#0f245c"/>
+    <g fill="#cff3ff"><circle cx="550" cy="11" r="1"/><circle cx="801" cy="68" r="1.6"/><circle cx="1052" cy="43" r="2.2"/><circle cx="733" cy="132" r="1"/><circle cx="984" cy="139" r="1.6"/><circle cx="665" cy="64" r="2.2"/><circle cx="916" cy="103" r="1"/><circle cx="597" cy="60" r="1.6"/><circle cx="848" cy="131" r="2.2"/><circle cx="1099" cy="120" r="1"/><circle cx="780" cy="27" r="1.6"/><circle cx="1031" cy="48" r="2.2"/><circle cx="712" cy="183" r="1"/><circle cx="963" cy="40" r="1.6"/><circle cx="644" cy="11" r="2.2"/><circle cx="895" cy="96" r="1"/><circle cx="576" cy="99" r="1.6"/><circle cx="827" cy="20" r="2.2"/><circle cx="1078" cy="55" r="1"/><circle cx="759" cy="204" r="1.6"/><circle cx="1010" cy="75" r="2.2"/><circle cx="691" cy="60" r="1"/><circle cx="942" cy="159" r="1.6"/><circle cx="623" cy="176" r="2.2"/><circle cx="874" cy="111" r="1"/><circle cx="555" cy="160" r="1.6"/><circle cx="806" cy="127" r="2.2"/><circle cx="1057" cy="12" r="1"/><circle cx="738" cy="11" r="1.6"/><circle cx="989" cy="124" r="2.2"/><circle cx="670" cy="155" r="1"/><circle cx="921" cy="104" r="1.6"/><circle cx="602" cy="167" r="2.2"/><circle cx="853" cy="148" r="1"/><circle cx="1104" cy="47" r="1.6"/></g>
+    <use href="#spark" x="709" y="61"/><use href="#spark" x="1061" y="130"/><use href="#spark" x="989" y="32"/>
+    <g transform="translate(871 102) rotate(-12)" stroke-linejoin="round">
+      <use href="#pad" y="12" fill="#709ce8" stroke="#0b1a48" stroke-width="8"/>
+      <use href="#pad" fill="url(#shell)" stroke="#0b1a48" stroke-width="7"/>
+      <path d="M-75-26h19v17h17v19h-17v17h-19V10h-17V-9h17Z" fill="#223165" stroke="#0c1c41" stroke-width="4"/>
+      <g stroke="#192755" stroke-width="4"><circle cx="68" cy="-18" r="11" fill="#ffcc57"/><circle cx="88" cy="3" r="11" fill="#ff798b"/><circle cx="48" cy="3" r="11" fill="#48d9fd"/><circle cx="68" cy="24" r="11" fill="#60ebc4"/></g>
+      <path d="M-14-9l-10 10 10 10m28-20L24 1 14 11M5-13L-5 15" fill="none" stroke="#3a52aa" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="61" font-size="19" font-weight="700" fill="#8ae8ff" letter-spacing="4">WEB GAMES  /  DEV TOOLS</text>
+      <text x="53" y="154" font-size="84" font-weight="800" fill="#fff" letter-spacing="-3">Haiyong<tspan fill="#74edff">.</tspan></text>
+    </g>
+  </g>
+</svg>

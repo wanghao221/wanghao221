@@ -1,49 +1,33 @@
-<p align = "center">
-  <img src = "https://github-readme-stats.vercel.app/api?username=wanghao221&show_icons=true&theme=tokyonight&line_height=27">
-  <img src = "https://github-readme-stats.vercel.app/api/top-langs/?username=wanghao221&theme=radical">
-</p>
+![Haiyong · Web Games / Dev Tools](images/haiyong.svg)
 
-<h2 align="center">Reach me on <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<p align="center">
-    <a href="https://blog.haiyong.site/" target="_blank">
-        <img src="https://img.shields.io/badge/blog-%E6%B5%B7%E6%8B%A5%E5%8D%9A%E5%AE%A2-d42328?style=flat&logo=bitdefender" alt="海拥个人博客">
-    </a>
-    <a href="https://game.haiyong.site/" target="_blank">
-        <img src="https://img.shields.io/badge/game-海拥游戏-yellow.svg" alt="1500+网页游戏">
-    </a>
-    <a href="https://code.haiyong.site" target="_blank">
-        <img src="https://img.shields.io/badge/code-%E6%B5%B7%E6%8B%A5%E8%B5%84%E6%BA%90%E5%BA%93-black.svg" alt="本站项目由海拥资源库托管">
-    </a>
-    <a href="https://nav.haiyong.site" target="_blank">
-        <img src="https://img.shields.io/badge/nav-%E6%B5%B7%E6%8B%A5%E5%AF%BC%E8%88%AA%E7%BD%91-green.svg" alt="海拥导航，1600+网址">
-    </a>
-    <a href="https://tools.haiyong.site/" target="_blank">
-        <img src="https://img.shields.io/badge/tools-海拥工具大全-orange?style=flat&logo=jsDelivr" alt="一站式轻松构建小程序、Web网站、移动应用">
-    </a>    
-    <a href="https://haiyong.blog.csdn.net/" target="_blank">
-        <img src="https://img.shields.io/badge/csdn-CSDN-critical" alt="CSDN">
-    </a>
-    <a href="https://juejin.cn/user/2040341402229751" target="_blank">
-        <img src="https://img.shields.io/badge/juejin-%E6%8E%98%E9%87%91-blue.svg" alt="掘金">
-    </a>
-    <a href="https://space.bilibili.com/63551025" target="_blank">
-        <img src="https://img.shields.io/badge/bilibili-%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9-ff69b4" alt="哔哩哔哩">
-    </a>
-</p>
-<p align="center">
-<h2 align="center">Technology Stack <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h2>
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java"/>
-<img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c"/>
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3"/>
-<img src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap"/>
-<img src="https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku"/>
-</p>
+## 你好，我是海拥 👋
 
-<p align = "center">
-<img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=wanghao221&show_icons=true&locale=en&layout=compact&theme=radical&line_height=0" />
-</p>
+我喜欢把浏览器变成游戏机，也用它做些小工具。在这里，你可以弹一段吉他、训练一条会找食物的蛇，或者和朋友用英语单词打擂台。
+
+[海拥博客](https://blog.haiyong.site/)　·　[在线游戏](https://game.haiyong.site/)　·　[实用工具](https://tools.haiyong.site/)　·　[开源组织](https://github.com/haiyong-dev)
+
+<table>
+<tr>
+<td width="42%"><a href="https://game.haiyong.site/word-heroes/"><img src="https://raw.githubusercontent.com/haiyong-dev/word-heroes/main/lite/title.webp" alt="单词英雄传 · 在线试玩"></a></td>
+<td>
+<h3>单词英雄传 · Word Heroes</h3>
+<p>把一张英语词表变成一场双人对决。选好英雄，答对出招，连答三题释放技能。也可以导入自己的词表，带进课堂玩接力。</p>
+<a href="https://game.haiyong.site/word-heroes/"><b>在线试玩 ↗</b></a>　<a href="https://github.com/haiyong-dev/word-heroes">查看源码</a>
+</td>
+</tr>
+</table>
+
+### 还可以玩什么？
+
+| 项目 | 从这里开始 |
+| --- | --- |
+| [🎸 JS Guitar](https://github.com/wanghao221/js-guitar) | [弹一段旋律](https://wanghao221.github.io/js-guitar/)，看看 JavaScript 如何让琴弦发声。 |
+| [🐍 Snake Game AI](https://github.com/wanghao221/SnakeGameAI) | 看一条贪吃蛇怎样通过强化学习和深度 Q 学习决定下一步。 |
+| [🎮 摸鱼小游戏](https://github.com/haiyong-dev/moyu) | 从网页游戏和小工具里挑一个，读代码、改规则，再试一局。 |
+
+### 写代码，也写教程
+
+常用 **JavaScript · HTML · CSS · Python**，也写 Java 和 C/C++。我把项目笔记和学习资源放在[个人网站](https://haiyong.site/)、[资源库](https://code.haiyong.site/)和[导航站](https://nav.haiyong.site/)。
+
+[CSDN](https://haiyong.blog.csdn.net/)　·　[掘金](https://juejin.cn/user/2040341402229751)　·　[哔哩哔哩](https://space.bilibili.com/63551025)
 
