@@ -4,18 +4,6 @@
 
 **独立开发者 · WebGL / H5 网页游戏与创意工具创作者 · 开源爱好者**
 
-<p>
-  <a href="https://haiyong.site/" target="_blank">
-    <img src="https://img.shields.io/badge/🏠_海拥主页-haiyong.site-0ea5e9?style=for-the-badge" alt="海拥主页" />
-  </a>
-  <a href="https://game.haiyong.site/" target="_blank">
-    <img src="https://img.shields.io/badge/🎮_海拥游戏-2000%2B_网页游戏-f59e0b?style=for-the-badge" alt="海拥游戏大全" />
-  </a>
-  <a href="https://3d.haiyong.site/" target="_blank">
-    <img src="https://img.shields.io/badge/🎬_3D_放映室-3d.haiyong.site-6366f1?style=for-the-badge" alt="海拥 3D 放映室" />
-  </a>
-</p>
-
 </div>
 
 ---
